@@ -1,0 +1,2 @@
+# Critoteta-
+Una criptomoneda moneda 
